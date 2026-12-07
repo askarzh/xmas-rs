@@ -1,0 +1,11 @@
+[package]
+name = "xmas"
+version = "0.1.0"
+edition = "2024"
+description = "The IOCCC 1988 Twelve Days of Christmas program, rewritten in Rust. Blazingly fast. Memory safe (not)."
+license = "CC-BY-SA-4.0"
+repository = "https://github.com/askarzh/xmas-rs"
+readme = "README.md"
+publish = false
+
+[dependencies]
