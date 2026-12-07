@@ -4,6 +4,7 @@
 >
 > \* Not memory safe.
 
+[![CI](https://github.com/askarzh/xmas-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/askarzh/xmas-rs/actions/workflows/ci.yml)
 ![unsafe](https://img.shields.io/badge/unsafe-100%25-red)
 ![loops](https://img.shields.io/badge/loops-0-blue)
 ![segfaults](https://img.shields.io/badge/segfaults-0%20(was%201)-brightgreen)
@@ -66,6 +67,8 @@ gcc -w -fpermissive xmas.c -o xmas && ./xmas
 - 🧬 **Faithful port.** The same cipher table, the same magic numbers (`-79`, `-13`, `-87`, `-86`, `-94`, `-27`, `-61`, `-65`), the same pointer walk.
 - ♻️ **Backward compatible.** The exit code is still `9`. Your CI pipelines that depend on it do not break.
 - 🧪 **Tested.** One integration test compares the output with the C original, byte for byte.
+  CI runs it on x86_64 and on aarch64, where the C original once crashed.
+  CI also builds the C original with AddressSanitizer, so the tabs never come back.
 - 📦 **Enterprise-grade binary size.** 458 KiB, 6.6 times larger than the C binary. Safety has a size.
 
 ## The migration story (a postmortem)
